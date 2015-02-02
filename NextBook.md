@@ -17,5 +17,9 @@
   * J. Roger Hindley and Jonathan P. Seldin. Lambda-Calculus and Combinators: An Introduction.
   * J. Roger Hindley. Basic Simple Type Theory.
   * Jean-Yves Girard, Yves Lafont and Paul Taylor. Proofs and Types. http://www.paultaylor.eu/stable/Proofs+Types.html (かなり logic 寄り、難しいかも)
+* 計算可能性理論
+  * J. R. Shoenfield. Recursion Theory.
+  * P. Odifreddi. Classical Recursion Theory.
+  * S. Barry Cooper. Computability Theory.
 
 （thanks: 教えてくださった方々）
